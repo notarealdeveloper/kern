@@ -32,3 +32,7 @@ pull-prod:
 
 build-deps:
 	@python -c 'import build' &>/dev/null || pip install build
+
+
+.PHONY: db
+db: ; @cat -- README.md
